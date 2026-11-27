@@ -316,7 +316,7 @@ BSkyTemp$Percentage <- with(BSkyTemp, base::round(({{selected.newVariable | safe
             alpha: {
                 el: new advancedSlider(config, {
                     no: "alpha",
-                    style: "ml-1",
+                    style: "ms-1",
                     label: pieChart.t('alpha'),
                     min: 0,
                     max: 1,
@@ -328,7 +328,7 @@ BSkyTemp$Percentage <- with(BSkyTemp, base::round(({{selected.newVariable | safe
                 el: new advancedSlider(config, {
                     no: "width",
                     label: pieChart.t('width'),
-                    style: "ml-1",
+                    style: "ms-1",
                     min: 0,
                     max: 1,
                     step: 0.1,

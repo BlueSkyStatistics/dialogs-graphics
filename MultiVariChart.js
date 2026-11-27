@@ -697,7 +697,7 @@ rm({{dataset.name}}_tmp)
                     required: true,
                     //filter: "String|Numeric|Logical|Ordinal|Nominal|Scale",
 					filter: "Numeric|Scale",
-					//style: "mt-1 ml-3",
+					//style: "mt-1 ms-3",
                     extraction: "NoPrefix",
                 }), r: ['{{ var | safe}}']
             },
@@ -748,7 +748,7 @@ rm({{dataset.name}}_tmp)
                     step: 1,
                     value: 1,
 					width: "w-25",
-					style: "ml-5",
+					style: "ms-5",
                 })
             }, 
 			printStatChk: {
@@ -773,7 +773,7 @@ rm({{dataset.name}}_tmp)
 			  step: 0.01,
 			  value: 0.05,
 			  extraction: "NoPrefix|UseComma",
-			  style: "ml-5"
+			  style: "ms-5"
 			})
 		  },
 		  pctMeanRangeAsXoffset: {
@@ -785,7 +785,7 @@ rm({{dataset.name}}_tmp)
 			  step: 0.5,
 			  value: 2.0,
 			  extraction: "NoPrefix|UseComma",
-			  style: "ml-5"
+			  style: "ms-5"
 			})
 		  },
 		  angleXaxis_text: {

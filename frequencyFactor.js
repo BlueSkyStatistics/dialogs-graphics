@@ -58,7 +58,7 @@ ggplot(data={{dataset.name}}, aes({{selected.x[0] | safe}}{{selected.y[0] | safe
                 el: new advancedSlider(config, {
                     no: "alpha",
                     label: frequencyFactor.t('alpha'),
-                    style: "ml-1",
+                    style: "ms-1",
                     min: 0,
                     max: 1,
                     step: 0.1,

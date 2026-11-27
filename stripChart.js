@@ -96,7 +96,7 @@ ggplot(data={{dataset.name}}, aes({{selected.x[0] | safe}}{{selected.y[0] | safe
             opacity: {
                 el: new advancedSlider(config, {
                     no: "opacity",
-                    style: "ml-1",
+                    style: "ms-1",
                     label: stripChart.t('alpha'),
                     min: 0,
                     max: 1,

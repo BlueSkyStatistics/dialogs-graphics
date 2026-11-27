@@ -106,7 +106,7 @@ if(!is.null(xstats))
                     max: 99999,
                     step: 1,
                     value: 1,
-					style:"ml-3",
+					style:"ms-3",
                 })
             },  
 			

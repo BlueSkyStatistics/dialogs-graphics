@@ -112,7 +112,7 @@ ggplot(data={{dataset.name}}, aes({{selected.x[0] | safe}}{{selected.y[0] | safe
                     label: ppPlots.t('alpha'),
                     min: 0,
                     max: 1,
-                    style: "ml-1",
+                    style: "ms-1",
                     step: 0.1,
                     value: 1,
                 }), r: ['alpha={{alpha|safe}},']
@@ -161,7 +161,7 @@ ggplot(data={{dataset.name}}, aes({{selected.x[0] | safe}}{{selected.y[0] | safe
                     options: ["Anderson-Darling", "Shapiro-Wilk", "Kolmogorov–Smirnov (KS)"], 
                     default: "Anderson-Darling",
 					width: "w-50",
-					style: "ml-4",
+					style: "ms-4",
                 })
 			},
             flipaxis: { el: new checkbox(config, { label: ppPlots.t('flip'), newline: true, no: "flipaxis" }), r: ' coord_flip() +' },

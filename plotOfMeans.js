@@ -91,7 +91,7 @@ ggplot(data=temp, aes({{ selected.x[0] | safe }}{{ selected.y[0] | safe }}{{ sel
                     label: plotOfMeans.t('alpha'),
                     min: 0,
                     max: 1,
-                    style: "ml-1",
+                    style: "ms-1",
                     step: 0.1,
                     value: 1,
                 }), r: ['alpha={{alpha|safe}},']
@@ -134,7 +134,7 @@ ggplot(data=temp, aes({{ selected.x[0] | safe }}{{ selected.y[0] | safe }}{{ sel
                 el: new advancedSlider(config, {
                     no: "confidenceInterval",
                     label: plotOfMeans.t('confidenceInterval'),
-                    style: "ml-1",
+                    style: "ms-1",
                     min: 0,
                     max: 1,
                     step: 0.05,

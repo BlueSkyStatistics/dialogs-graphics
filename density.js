@@ -61,7 +61,7 @@ ggplot(data={{dataset.name}}, aes({{selected.x[0] | safe}}{{selected.y[0] | safe
                     no: "alpha",
                     label: density.t('alpha'),
                     min: 0,
-                    style: "ml-2",
+                    style: "ms-2",
                     max: 1,
                     step: 0.1,
                     value: 1,

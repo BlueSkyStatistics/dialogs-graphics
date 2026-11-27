@@ -64,7 +64,7 @@ if ("package:choroplethrMaps" %in% search()) {
                 el: new advancedSlider(config, {
                     no: "colors",
                     label: usCountyMap.t('colors'),
-                    style:"ml-1",
+                    style:"ms-1",
                     min: 1,
                     max: 9,
                     step: 1,

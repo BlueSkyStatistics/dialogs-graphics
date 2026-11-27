@@ -49,7 +49,7 @@ ggplot(data={{dataset.name}}, aes({{if (options.selected.x[0] == "")}}x='', {{#e
                 el: new advancedSlider(config, {
                     no: "alpha",
                     label: Coxcomb.t('alpha'),
-                    style: "ml-1",
+                    style: "ms-1",
                     min: 0,
                     max: 1,
                     step: 0.1,
@@ -60,7 +60,7 @@ ggplot(data={{dataset.name}}, aes({{if (options.selected.x[0] == "")}}x='', {{#e
                 el: new advancedSlider(config, {
                     no: "width",
                     label: Coxcomb.t('width'),
-                    style: "ml-1",
+                    style: "ms-1",
                     min: 0,
                     max: 1,
                     step: 0.1,
