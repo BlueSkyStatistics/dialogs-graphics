@@ -331,7 +331,7 @@ class barChartModal extends baseModal {
                     max: 1,
                     step: 0.01,
                     value: 0.95,
-                    style: "ml-3",
+                    style: "ms-3",
                     extraction: "NoPrefix|UseComma"
                 }).content,
                 new checkbox(config, {

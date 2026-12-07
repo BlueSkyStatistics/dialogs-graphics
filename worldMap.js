@@ -63,7 +63,7 @@ if ("package:choroplethrMaps" %in% search()) {
             colors: {
                 el: new advancedSlider(config, {
                     no: "colors",
-                    style:"ml-1",
+                    style:"ms-1",
                     label: worldMap.t('colors'),
                     min: 1,
                     max: 9,

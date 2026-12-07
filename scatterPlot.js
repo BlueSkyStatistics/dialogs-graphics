@@ -164,7 +164,7 @@ ggplot(data={{dataset.name}}, aes({{selected.x[0] | safe}}{{selected.y[0] | safe
             bins: {
                 el: new advancedSlider(config, {
                     no: "bins",
-                    style: "ml-1",
+                    style: "ms-1",
                     label: scatterPlot.t('bins'),
                     min: 0,
                     max: 100,
@@ -176,7 +176,7 @@ ggplot(data={{dataset.name}}, aes({{selected.x[0] | safe}}{{selected.y[0] | safe
             squaredBins: {
                 el: new advancedSlider(config, {
                     no: "squaredBins",
-                    style: "ml-1",
+                    style: "ms-1",
                     label: scatterPlot.t('squaredbins'),
                     min: 0,
                     max: 100,
@@ -188,7 +188,7 @@ ggplot(data={{dataset.name}}, aes({{selected.x[0] | safe}}{{selected.y[0] | safe
             opacity: {
                 el: new advancedSlider(config, {
                     no: "opacity",
-                    style: "ml-1",
+                    style: "ms-1",
                     label: scatterPlot.t('alpha'),
                     min: 0,
                     max: 1,

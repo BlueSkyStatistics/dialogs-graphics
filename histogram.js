@@ -55,7 +55,7 @@ ggplot(data={{dataset.name}}, aes({{selected.x[0] | safe}}{{if (options.selected
                     no: "alpha",
                     label: histogram.t('alpha'),
                     min: 0,
-                    style: "ml-1",
+                    style: "ms-1",
                     max: 1,
                     step: 0.1,
                     value: 0.4,

@@ -51,7 +51,7 @@ ggpairs(data={{dataset.name}}, {{if(options.selected.fill != "")}}\nmapping = gg
                   no: "alpha",
                   label: scatterPlotMatrix.t('alpha'),
                   min: 0,
-                  style: "ml-1",
+                  style: "ms-1",
                   max: 1,
                   step: 0.1,
                   value: 1,
